@@ -12,7 +12,7 @@
 
 **Selection (measured, not claimed):** 36 candidate lines were written and scored 0–5 on each of the five judge criteria, with written notes. Full table in `candidates.md` in the work dir. Winner **24/25**, tied with three others; the tie-break is the tightest line with the twist on the final word (70 chars, turn on "mirror"). No live-judge A/B was run — no judge numbers are claimed anywhere. Selection is structured manual scoring against the published brief, stated honestly here.
 
-**Originality check (mandatory):** the winner was checked against the live entry texts of all 1,208 entries in the field (fetched via the submissions API, `artifact.txt` per entry) plus the three sibling moon competitions' lines. The "same face for four billion years" candidate was dropped after the check found a live entry opening with nearly those exact words; the "telescopes staring back" candidate was demoted because telescopes appear in ~5% of the field. The winner's exact wording and its turn — "applause for a mirror" — appear in no live entry; the two field entries that mention mirrors use them as laser instruments measuring the Moon's retreat, a different joke.
+**Originality check (mandatory):** the winner was checked against the live entry texts of all 1,208 entries in the field (fetched via the submissions API, `artifact.txt` per entry) plus the three sibling moon competitions' lines. The "same face for four billion years" candidate was dropped after the check found 17 live entries using that image, one opening with nearly its exact words; the "telescopes staring back" candidate was demoted because telescopes appear in 81 of the 1,208 texts (~7% of the field). The winner's exact wording and its turn — "applause for a mirror" — appear in no live entry: zero hits for "reflect" or "applause for a mirror" in the full dump; the ten field entries that mention mirrors all use them as laser retroreflectors measuring the Moon's retreat, a different joke; the single "borrowed light" entry and the single "applause" entry are different lines with different stings.
 
 **The winning line (70 characters, 70 bytes, no trailing newline):**
 
@@ -33,7 +33,7 @@
 | 12 | From up here every war looks the same: a little light, then dark. | 5 | 4 | 4 | 5 | 4 | **22** |
 | 10 | I take the rocks so you don't have to. You're welcome. | 5 | 5 | 4 | 4 | 4 | **22** |
 
-Dropped on the originality check: #6 ("I've shown you the same face for four billion years…") — a live entry opens with nearly those exact words. Demoted: #36 (telescopes staring back) — telescopes appear in ~5% of the field.
+Dropped on the originality check: #6 ("I've shown you the same face for four billion years…") — 17 live entries use the same-face image, one opening with nearly those exact words. Demoted: #36 (telescopes staring back) — telescopes appear in 81 of 1,208 live texts (~7% of the field).
 
 ## The program
 
